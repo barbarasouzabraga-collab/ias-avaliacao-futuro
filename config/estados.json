@@ -1,0 +1,9 @@
+{
+  "estados": [
+    {
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "arquivo": "dados/ms.json.enc"
+    }
+  ]
+}
